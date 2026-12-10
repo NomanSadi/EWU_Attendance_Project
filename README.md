@@ -2,6 +2,8 @@
 
 An attendance management system for East West University, built on **Oracle Database** with an **Oracle APEX** front end (27 pages).
 
+**Live app:** https://oracleapex.com/ords/r/ewu/ewu-attendance-management-system/dashboard (sign-in required; ask the author for a login)
+
 ## What's in this repo
 
 | File | What it does |
